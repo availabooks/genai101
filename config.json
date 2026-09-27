@@ -5,5 +5,68 @@
   ],
   "appSlug": "genai101",
   "pagesProjectName": "book-genai101",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "system": "dev",
+  "chapterLabel": "Chapter",
+  "versions": {
+    "alpha": {
+      "chapters": [
+        {
+          "id": "how-to-use",
+          "title": "How to use this book",
+          "filename": "1.html"
+        },
+        {
+          "id": "workflow",
+          "title": "Use AI as a workflow, not an oracle",
+          "filename": "2.html"
+        },
+        {
+          "id": "resume",
+          "title": "Build the resume from facts before tailoring it",
+          "filename": "3.html"
+        },
+        {
+          "id": "job-posting",
+          "title": "Decode the posting before changing the resume",
+          "filename": "4.html"
+        },
+        {
+          "id": "interview",
+          "title": "Practice until your evidence is easy to say",
+          "filename": "5.html"
+        },
+        {
+          "id": "visual",
+          "title": "Create a professional visual from a message brief",
+          "filename": "6.html"
+        },
+        {
+          "id": "muse",
+          "title": "Use Muse to keep the project durable",
+          "filename": "7.html"
+        },
+        {
+          "id": "ai-modes",
+          "title": "Use AI Modes to make your AI habits visible",
+          "filename": "8.html"
+        },
+        {
+          "id": "capstone",
+          "title": "Assemble one consistent application kit",
+          "filename": "9.html"
+        },
+        {
+          "id": "prompts-and-worksheets",
+          "title": "Prompts and worksheets",
+          "filename": "10.html"
+        },
+        {
+          "id": "sources",
+          "title": "Sources and product notes",
+          "filename": "11.html"
+        }
+      ]
+    }
+  }
 }
