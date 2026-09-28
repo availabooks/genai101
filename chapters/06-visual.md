@@ -6,12 +6,14 @@ You can do this chapter on its own. Bring a reader, a purpose, and the facts you
 
 ## Choose the deliverable
 
-| Flyer | Profile visual |
-| --- | --- |
-| One clear offer | One clear identity |
-| Audience action | Professional focus |
+
+| Flyer                                 | Profile visual       |
+| ------------------------------------- | -------------------- |
+| One clear offer                       | One clear identity   |
+| Audience action                       | Professional focus   |
 | Date and place, if the event has them | Proof or specialties |
-| Contact route | Contact route |
+| Contact route                         | Contact route        |
+
 
 Pick the column that matches a real next use. A club workshop next week needs a flyer with a date, a place, and a way to show up. A networking introduction needs a profile with your focus and one proof point. Write the destination in your notes: printed half-sheet, story image, portfolio banner, or slide. The destination decides the shape and the amount of text.
 
@@ -21,21 +23,21 @@ You are done with this step when you can say which column you chose, who will se
 
 Fill the brief before you ask for copy or an image. It is the fact bank for this piece.
 
-**Audience:** ________________________________
+**Audience:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Single purpose:** ________________________________
+**Single purpose:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Headline:** ________________________________
+**Headline:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Three supporting points:** ________________________________
+**Three supporting points:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Call to action:** ________________________________
+**Call to action:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Required facts:** ________________________________
+**Required facts:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Visual mood:** ________________________________
+**Visual mood:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-**Things to avoid:** ________________________________
+**Things to avoid:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Audience is a person with a situation: "cashiers who might pick up a Saturday close," or "a hiring manager glancing at a profile on a phone." Single purpose is the one action or impression you want. A headline states that purpose in a few words you would say out loud. Supporting points come from verified work. For the store example, the points might be shift supervision, closing twice a week, and training two cashiers. A call to action tells the reader what to do next: ask for the Saturday close, open your resume, or meet you at a booth.
 
@@ -45,7 +47,11 @@ You are done with this step when a classmate could design from the brief without
 
 ## Generate the copy before the image
 
+
+
 > **Prompt:** Create three concise copy options for a \[flyer or profile\] aimed at \[audience\]. The single goal is \[goal\]. Use these verified facts only: \[facts\]. Each option needs a headline, subhead, three short points, and a call to action. Do not invent testimonials, prices, dates, credentials, or contact information.
+
+
 
 Fill the brackets from your message brief and press Return in Meta AI. These two options stay inside the fact bank. They also repeat the facts as the points, which is safe and still dull. Keep the headline you would actually say, then rewrite the points in your own words.
 
